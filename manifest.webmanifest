@@ -1,0 +1,23 @@
+{
+ "name": "Açık İşyeri Hekimliği",
+ "short_name": "İşyeri Hekimliği",
+ "lang": "tr",
+ "start_url": "./",
+ "scope": "./",
+ "display": "standalone",
+ "background_color": "#F7F5F0",
+ "theme_color": "#7A4300",
+ "icons": [
+  {
+   "src": "simge-192.png",
+   "sizes": "192x192",
+   "type": "image/png"
+  },
+  {
+   "src": "simge-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "any maskable"
+  }
+ ]
+}
