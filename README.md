@@ -1,6 +1,6 @@
 # Açık İşyeri Hekimliği
 
-İşyeri hekimliği sınavına hazırlananlar için ücretsiz çalışma uygulaması: **https://peritotr.github.io/acik-isyeri-hekimligi/**
+İşyeri hekimliği sınavına hazırlananlar için ücretsiz çalışma uygulaması: **https://acik-isyeri-hekimligi.github.io/**
 
 - Sınav tarihine ve günlük saatine göre çalışma planı
 - 250 özgün soru, açıklamalı ve zorluk etiketli
@@ -17,7 +17,7 @@
 
 ## Hatalı soru bildirmek
 
-[Yeni kayıt aç](https://github.com/peritotr/acik-isyeri-hekimligi/issues/new), sorunun metnini ve kaynağını yaz. Sorular `sorular.js` dosyasındadır.
+[Yeni kayıt aç](https://github.com/acik-isyeri-hekimligi/acik-isyeri-hekimligi.github.io/issues/new), sorunun metnini ve kaynağını yaz. Sorular `sorular.js` dosyasındadır.
 
 ## Telefonda kullanmak
 

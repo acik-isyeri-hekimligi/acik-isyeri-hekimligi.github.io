@@ -6,7 +6,7 @@
 <meta name="color-scheme" content="light dark">
 <title>Açık İşyeri Hekimliği: ücretsiz çalışma planı ve 250 soru</title>
 <meta name="description" content="İşyeri hekimliği sınavına hazırlananlar için ücretsiz çalışma planı, 250 özgün soru, 5 hazır deneme ve yanlış defteri. Üyelik ve reklam yok.">
-<meta property="og:title" content="Açık İşyeri Hekimliği"><meta property="og:description" content="İşyeri hekimliği sınavına hazırlananlar için ücretsiz çalışma planı, 250 özgün soru, 5 hazır deneme ve yanlış defteri. Üyelik ve reklam yok."><meta property="og:type" content="website"><meta property="og:url" content="https://peritotr.github.io/acik-isyeri-hekimligi/"><meta property="og:image" content="https://peritotr.github.io/acik-isyeri-hekimligi/simge-512.png">
+<meta property="og:title" content="Açık İşyeri Hekimliği"><meta property="og:description" content="İşyeri hekimliği sınavına hazırlananlar için ücretsiz çalışma planı, 250 özgün soru, 5 hazır deneme ve yanlış defteri. Üyelik ve reklam yok."><meta property="og:type" content="website"><meta property="og:url" content="https://acik-isyeri-hekimligi.github.io/"><meta property="og:image" content="https://acik-isyeri-hekimligi.github.io/simge-512.png">
 <link rel="manifest" href="manifest.webmanifest"><link rel="apple-touch-icon" href="simge-180.png">
 <meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="Açık İşyeri Hekimliği">
 <meta name="theme-color" content="#F7F5F0" media="(prefers-color-scheme: light)"><meta name="theme-color" content="#201B13" media="(prefers-color-scheme: dark)">
@@ -556,7 +556,7 @@ function vSet(){
   <label class="f">Deneme günü<select name="mock"><option value="-1">Deneme önerme</option>${[1,2,3,4,5,6,0].map(i=>`<option value="${i}" ${S.mockDay===i?'selected':''}>${DOW[i]}</option>`).join('')}</select></label>
   <div><button class="btn main">Ayarları kaydet</button></div></form>
   <section class="panel stack"><h2>${sync.on?'Eşitleme ve yedek':'Yedek'}</h2><p>${sync.on?`Planın Claude hesabına kaydediliyor. Aynı bağlantıyı aynı hesapla açtığın telefon, tablet ve bilgisayarda kaldığın yerden sürer. Durum: <b>${sync.state}</b>.`:'Verilerin yalnızca bu cihazdaki bu tarayıcıda durur. Tarayıcı verilerini silersen kaybolur, bu yüzden haftada bir yedek al. Aynı yedeği başka bir cihazda açıp kaldığın yerden sürdürebilirsin.'}</p><p class="muted small">${S.backup?'Son yedek: '+fd(S.backup):'Henüz yedek almadın.'}</p><div class="row"><button class="btn main" data-a="export">Yedek al</button><button class="btn" data-a="import">Yedekten geri yükle</button></div></section>
-  <section class="panel stack"><h2>Hakkında</h2><p>Açık İşyeri Hekimliği ücretsizdir. Üyelik, reklam ve izleme yoktur; yazdıkların bu cihazdan çıkmaz. Sorular ve konu süreleri yapay zekâyla hazırlandı, işyeri hekimi veya hukukçu kontrolünden geçmedi. Mevzuat soruları Ocak 2027 bilgisine göre yazıldı, değişiklikleri güncel metinden izle. Yalnızca sınava hazırlık içindir, hasta bakımında veya hukuki kararda kullanılmaz. Bakanlık, Gazi Üniversitesi veya ÖSYM ile bağlantısı yoktur.</p><p><a href="https://github.com/peritotr/acik-isyeri-hekimligi" target="_blank" rel="noopener">Kaynak kodu ve hata bildirimi</a></p></section>
+  <section class="panel stack"><h2>Hakkında</h2><p>Açık İşyeri Hekimliği ücretsizdir. Üyelik, reklam ve izleme yoktur; yazdıkların bu cihazdan çıkmaz. Sorular ve konu süreleri yapay zekâyla hazırlandı, işyeri hekimi veya hukukçu kontrolünden geçmedi. Mevzuat soruları Ocak 2027 bilgisine göre yazıldı, değişiklikleri güncel metinden izle. Yalnızca sınava hazırlık içindir, hasta bakımında veya hukuki kararda kullanılmaz. Bakanlık, Gazi Üniversitesi veya ÖSYM ile bağlantısı yoktur.</p><p><a href="https://github.com/acik-isyeri-hekimligi/acik-isyeri-hekimligi.github.io" target="_blank" rel="noopener">Kaynak kodu ve hata bildirimi</a></p></section>
   <section class="panel stack"><h2>Baştan başla</h2><p>Plan, konu geçmişi, denemeler, test sonuçları ve yanlış defteri silinir.</p><div><button class="btn danger" data-a="reset">Her şeyi sil</button></div></section></div>`;
 }
 
@@ -587,7 +587,7 @@ function pick(scope,src,n,z='mix',v=false){ // ders ağırlığı ve zorluk oran
 const DENEME=(()=>{const D=Array.from({length:5},()=>[]);let i=0;for(const s of SUBJ){i++;for(const z of[1,2,3])for(const q of BANK)if(q.sid===s.id&&q.z===z)D[i++%5].push(q)}return D})();
 const isDen=v=>/^d[1-5]$/.test(v);
 function startTest(Q,scope,mode){S.test={mode,scope,at:Date.now(),limit:Q.length*PACE,i:0,end:null,items:Q.map(q=>({id:q.id,p:shuf([0,1,2,3,4]),a:null,m:false}))};save();render();scrollTo(0,0)}
-const bildir=id=>'https://github.com/peritotr/acik-isyeri-hekimligi/issues/new?title='+encodeURIComponent('Hatalı soru: '+id)+'&body='+encodeURIComponent('Soru: '+QB[id].q+'\n\nNeden hatalı, kaynağın ne?\n');
+const bildir=id=>'https://github.com/acik-isyeri-hekimligi/acik-isyeri-hekimligi.github.io/issues/new?title='+encodeURIComponent('Hatalı soru: '+id)+'&body='+encodeURIComponent('Soru: '+QB[id].q+'\n\nNeden hatalı, kaynağın ne?\n');
 function vTest(){
   const t=S.test;if(t&&!t.end)return vRun(t);if(t&&t.end)return vRes(t);
   const seen=BANK.filter(q=>qst(q.id).n).length,wr=pool('all','bad').length;
